@@ -103,7 +103,7 @@ I'm Priyaansh, a B.Tech (Hons.) computer science student at RV University, Benga
 
 <p>
   <img src="assets/identity/enfilade-mark.svg" width="20" align="center" alt="">&nbsp;
-  <a href="https://www.linkedin.com/in/priyaansh-jaiswal-05883b29a"><b>LinkedIn</b></a> · <a href="https://github.com/priyaansh21"><b>GitHub</b></a>
+  <a href="https://www.linkedin.com/in/priyaansh-jaiswal"><b>LinkedIn</b></a> · <a href="https://github.com/priyaansh21"><b>GitHub</b></a>
 </p>
 
 <p align="center">
