@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.webp"><img src="assets/hero.webp" width="100%" alt="Priyaansh Jaiswal in large heavy letters. Orange and blue ink sweeps through the name, dissolving the letters and forming them again."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="art/still/hero.webp"><img src="art/hero.webp" width="100%" alt="Priyaansh Jaiswal in large heavy letters. Orange and blue ink sweeps through the name, dissolving the letters and forming them again."></picture>
 
 # I build things that catch impostors
 
@@ -6,7 +6,7 @@ I'm Priyaansh, a final-year cybersecurity student at RV University, Bengaluru. I
 
 <br>
 
-<a href="https://github.com/priyaansh21/HIDShield"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hidshield.webp"><img src="assets/hidshield.svg" align="left" width="440" alt="A USB cable slithers across the dark like a snake. Its head is the plug, and it flicks an orange tongue."></picture></a>
+<a href="https://github.com/priyaansh21/HIDShield"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/still/hidshield.webp"><img src="art/hidshield.svg" align="left" width="440" alt="A USB cable slithers across the dark like a snake. Its head is the plug, and it flicks an orange tongue."></picture></a>
 
 ### A keyboard that isn't a keyboard
 
@@ -16,7 +16,7 @@ Some USB sticks pretend to be keyboards and start typing commands the moment you
 
 <br clear="all">
 
-<a href="https://github.com/priyaansh21/CloudContextGuard"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/cloudcontextguard.webp"><img src="assets/cloudcontextguard.svg" align="right" width="440" alt="Flying through stone gates marked Identity, Network and Policy, until the MFA gate drops shut in orange."></picture></a>
+<a href="https://github.com/priyaansh21/CloudContextGuard"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/still/cloudcontextguard.webp"><img src="art/cloudcontextguard.svg" align="right" width="440" alt="Flying through stone gates marked Identity, Network and Policy, until the MFA gate drops shut in orange."></picture></a>
 
 ### A login that isn't its owner
 
@@ -26,7 +26,7 @@ In **[CloudContextGuard](https://github.com/priyaansh21/CloudContextGuard)** tha
 
 <br clear="all">
 
-<a href="https://github.com/priyaansh21/NIDS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/sentinelsphere.webp"><img src="assets/sentinelsphere.svg" align="left" width="440" alt="An engraved eye watches traffic drift in, then snaps toward a flood of orange arriving from one side."></picture></a>
+<a href="https://github.com/priyaansh21/NIDS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/still/sentinelsphere.webp"><img src="art/sentinelsphere.svg" align="left" width="440" alt="An engraved eye watches traffic drift in, then snaps toward a flood of orange arriving from one side."></picture></a>
 
 ### Traffic that isn't just traffic
 
@@ -36,7 +36,7 @@ An attack looks like ordinary packets until you see the pattern.
 
 <br clear="all">
 
-<a href="https://github.com/priyaansh21/QR-Fishing-Detector"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/qrshield.webp"><img src="assets/qrshield.svg" align="right" width="440" alt="A koi with square scales swims toward a fish hook, then its scales rearrange into a QR code."></picture></a>
+<a href="https://github.com/priyaansh21/QR-Fishing-Detector"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/still/qrshield.webp"><img src="art/qrshield.svg" align="right" width="440" alt="A koi with square scales swims toward a fish hook, then its scales rearrange into a QR code."></picture></a>
 
 ### A link that isn't your bank
 
