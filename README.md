@@ -1,46 +1,26 @@
-<img src="assets/hero.svg" width="100%" alt="Priyaansh Jaiswal, written twice. The large version has letters of uneven width: typed by a person, every key is held differently. The small pink version has letters that are all equally narrow: typed by a script, every key is held the same.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.webp"><img src="assets/hero.webp" width="100%" alt="Priyaansh Jaiswal in large gothic letters. Orange and blue ink sweeps through the name, dissolving the letters and forming them again. Cybersecurity, Bengaluru."></picture>
 
-# I build software that notices what's slightly off
+# I build things that catch impostors
 
-I'm Priyaansh, a final-year cybersecurity student at RV University, Bengaluru. I mostly work in Python and FastAPI. I use scikit-learn when a model earns its place, and React when someone needs to see the reasoning.
+A keyboard that isn't a keyboard. A login that isn't its owner. A link that isn't your bank. I'm Priyaansh, a final-year cybersecurity student at RV University, and these are the four I went after.
 
-My name above is drawn with simulated typing from HIDShield, the first project below. Each letter is stretched by how long its key was held down.
+<a href="https://github.com/priyaansh21/HIDShield"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hidshield.webp"><img src="assets/hidshield.svg" width="100%" alt="A USB cable slithers across the dark like a snake. Its head is the plug, and it flicks an orange tongue."></picture></a>
 
-<br>
+Some USB sticks pretend to be keyboards and start typing commands the moment you plug them in. **[HIDShield](https://github.com/priyaansh21/HIDShield)** catches them by typing rhythm alone and never looks at which keys were pressed. It has 296 tests. It still misses scripts built to imitate human rhythm, and the report says so.
 
-<a href="https://github.com/priyaansh21/HIDShield"><img src="assets/hidshield.svg" width="100%" alt="Key presses over time. A person's presses are uneven. In the middle, a pink burst: 40 keys in half a second."></a>
+<a href="https://github.com/priyaansh21/CloudContextGuard"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/cloudcontextguard.webp"><img src="assets/cloudcontextguard.svg" width="100%" alt="Flying through gothic stone gates marked Identity, Network and Policy, until the MFA gate drops shut in orange."></picture></a>
 
-### [HIDShield](https://github.com/priyaansh21/HIDShield) spots a keyboard that isn't a person
+A stolen login opens every door its owner could. In **[CloudContextGuard](https://github.com/priyaansh21/CloudContextGuard)** that permission is only the first of five checks, and every refusal comes with its reason. It's a local simulation with a written threat model and 82 tests.
 
-Some USB sticks pretend to be keyboards and type commands the moment you plug them in. HIDShield catches them from typing rhythm alone and never looks at which keys were pressed. It has 296 tests. It still misses scripts built to imitate human rhythm, and the report says so.
+<a href="https://github.com/priyaansh21/NIDS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/sentinelsphere.webp"><img src="assets/sentinelsphere.svg" width="100%" alt="An engraved eye watches traffic drift in, then snaps toward a flood of orange arriving from one side."></picture></a>
 
-<br>
+**[SentinelSphere](https://github.com/priyaansh21/NIDS)** watches a network. Fixed rules catch five known attacks, two models look for the rest, and alerts appear live on a dashboard. The models are trained on data the project generates itself.
 
-<a href="https://github.com/priyaansh21/CloudContextGuard"><img src="assets/cloudcontextguard.svg" width="100%" alt="Five checks in a row: identity, network, policy, MFA and risk. Four are solid. MFA is an empty pink ring."></a>
+<a href="https://github.com/priyaansh21/QR-Fishing-Detector"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/qrshield.webp"><img src="assets/qrshield.svg" width="100%" alt="A koi with square scales swims toward a fish hook, then its scales rearrange into a QR code."></picture></a>
 
-### [CloudContextGuard](https://github.com/priyaansh21/CloudContextGuard) says no when one check is missing
+You can't see where a QR code leads until you've taken the bait. **[QR Shield](https://github.com/priyaansh21/QR-Fishing-Detector)** reads the link first, looks for lookalike names and other warning signs, then gives a score from 0 to 100 and explains it.
 
-A stolen login usually carries every permission its owner had. Here, having permission is only the first of five checks, and every refusal comes with its reason. It's a local simulation with a written threat model and 82 tests.
-
-<br>
-
-<a href="https://github.com/priyaansh21/NIDS"><img src="assets/nids.svg" width="100%" alt="Traffic over time. Low, normal bars, then a tall pink SYN flood crossing the alert line at 25 SYN packets in 10 seconds."></a>
-
-### [SentinelSphere](https://github.com/priyaansh21/NIDS) watches a network for the burst that doesn't belong
-
-Fixed rules catch five known attacks, and two models look for the rest. Alerts appear live on a dashboard, where past attacks can be replayed. The models are trained on data the project generates itself.
-
-<br>
-
-<a href="https://github.com/priyaansh21/QR-Fishing-Detector"><img src="assets/qr.svg" width="100%" alt="paypa1.com in large letters, with the number one in pink. That is a one, not an L."></a>
-
-### [QR Shield](https://github.com/priyaansh21/QR-Fishing-Detector) reads the link before you do
-
-You can't see where a QR code goes until you've scanned it. QR Shield decodes it, checks the link for lookalike names and other warning signs, then gives a score from 0 to 100 and explains it.
-
-<br>
-
-## Smaller things
+## Smaller pieces
 
 - [MalSim](https://github.com/priyaansh21/malsim-backend) scores suspicious files. The hashing is real, and the sandbox is simulated.
 - [HEALIX](https://github.com/priyaansh21/CORTEX-SHIELD) is a hackathon prototype for incident response that always asks a human before touching payments.
